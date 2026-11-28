@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.55" stop-color="#12291A"/>
+      <stop offset="1" stop-color="#1E4023"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <circle cx="1130" cy="40" r="190" fill="#2F5D33" opacity="0.35"/>
+  <circle cx="1210" cy="330" r="120" fill="#E8A020" opacity="0.14"/>
+  <rect x="72" y="86" width="54" height="6" rx="3" fill="#E8A020"/>
+  <text x="70" y="168" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#FAF6EE">Elahe Abdali</text>
+  <text x="72" y="222" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" fill="#C9D6C5">Front-End Engineer</text>
+  <text x="72" y="272" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#8FA98F">React · Next.js · TypeScript · Tailwind CSS</text>
+  <text x="72" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#6E856E">Tehran, Iran — building fast, accessible, bilingual web apps</text>
+</svg>
