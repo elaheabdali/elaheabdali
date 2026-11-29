@@ -8,6 +8,7 @@ Building fast, accessible, bilingual (FA/EN · RTL/LTR) web apps from Tehran, Ir
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Elahe%20Abdali-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elaheabdali/)
 [![Live — Sabzineh](https://img.shields.io/badge/Live-Sabzineh-1E4023?style=flat&logo=vercel&logoColor=white)](https://sabzineh-web.vercel.app)
+[![Live — Qestino](https://img.shields.io/badge/Live-Qestino-0B1F3A?style=flat&logo=vercel&logoColor=white)](https://qestino.vercel.app)
 [![Live — Ela](https://img.shields.io/badge/Live-Ela%20Coffee-4A2E1B?style=flat&logo=vercel&logoColor=white)](https://ela-coffee-yi88.vercel.app)
 ![Open to work](https://img.shields.io/badge/Open%20to-Front--End%20Roles-E8A020?style=flat)
 
@@ -70,6 +71,21 @@ Multi-vendor marketplace for organic & local food with weekly subscription boxes
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20·%20Neon-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 &nbsp;**[→ Live demo](https://sabzineh-web.vercel.app)** · **[→ Repository](https://github.com/elaheabdali/sabzineh)**
+
+### 💳 Qestino — BNPL Installment Credit Platform
+
+<a href="https://github.com/elaheabdali/qestino"><img src="./assets/qestino.svg" alt="Qestino" width="100%" /></a>
+
+Buy-now-pay-later platform with three panels (customer, merchant, admin): OTP login with httpOnly sessions, a 4-step credit-application wizard, an installment & penalty engine (integer Toman, Jalali dates), a double-entry-style ledger with derived balances and a reconciliation page, merchant settlements, withdrawals and subscriptions, wallet top-ups and BNPL checkout via Zarinpal (sandbox), real-time notifications over SSE, and AI extraction from national-card photos with checksum validation. Bilingual FA/EN with full RTL/LTR and dark/light mode.
+
+**Measured on the live site (PageSpeed, desktop): Performance 99 · Accessibility 96 · Best Practices 100 · SEO 100** — 119 unit tests and 10 Playwright E2E tests passing.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20·%20Neon-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+&nbsp;**[→ Live demo](https://qestino.vercel.app)** · **[→ Repository](https://github.com/elaheabdali/qestino)**
 
 ### ☕ Ela — Coffee & Matcha Storefront
 
