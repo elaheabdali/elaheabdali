@@ -78,7 +78,7 @@ Multi-vendor marketplace for organic & local food with weekly subscription boxes
 
 Buy-now-pay-later platform with three panels (customer, merchant, admin): OTP login with httpOnly sessions, a 4-step credit-application wizard, an installment & penalty engine (integer Toman, Jalali dates), a double-entry-style ledger with derived balances and a reconciliation page, merchant settlements, withdrawals and subscriptions, wallet top-ups and BNPL checkout via Zarinpal (sandbox), real-time notifications over SSE, and AI extraction from national-card photos with checksum validation. Bilingual FA/EN with full RTL/LTR and dark/light mode.
 
-**Measured on the live site (PageSpeed, desktop): Performance 99 · Accessibility 96 · Best Practices 100 · SEO 100** — 119 unit tests and 10 Playwright E2E tests passing.
+**Measured on the live site (PageSpeed, desktop): Performance 99 · Accessibility 96 · Best Practices 100 · SEO 100** — 140 unit tests and 10 Playwright E2E tests passing.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
