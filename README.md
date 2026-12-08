@@ -10,6 +10,7 @@ Building fast, accessible, bilingual (FA/EN · RTL/LTR) web apps from Tehran, Ir
 [![Live — Sabzineh](https://img.shields.io/badge/Live-Sabzineh-1E4023?style=flat&logo=vercel&logoColor=white)](https://sabzineh-web.vercel.app)
 [![Live — Qestino](https://img.shields.io/badge/Live-Qestino-0B1F3A?style=flat&logo=vercel&logoColor=white)](https://qestino.vercel.app)
 [![Live — Ela](https://img.shields.io/badge/Live-Ela%20Coffee-4A2E1B?style=flat&logo=vercel&logoColor=white)](https://ela-coffee-yi88.vercel.app)
+[![Live — Medora](https://img.shields.io/badge/Live-Medora-0F766E?style=flat&logo=vercel&logoColor=white)](https://medora-nu7l.vercel.app)
 ![Open to work](https://img.shields.io/badge/Open%20to-Front--End%20Roles-E8A020?style=flat)
 
 </div>
@@ -97,6 +98,21 @@ Bilingual (FA/EN) Next.js storefront for coffee & matcha with cart, checkout, an
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 &nbsp;**[→ Live demo](https://ela-coffee-yi88.vercel.app)** · **[→ Repository](https://github.com/elaheabdali/ela-coffee)**
+
+### 🩺 Medora — Telehealth & Appointment SaaS
+
+<a href="https://github.com/elaheabdali/medora"><img src="./assets/medora.svg" alt="Medora" width="100%" /></a>
+
+Bilingual (FA/EN) multi-tenant telehealth & appointment SaaS — Jalali booking engine with no-overlap slots, clinic subscriptions, and simulated visit rooms. Next.js 16, TypeScript, Prisma, Neon Postgres.
+
+**215 unit tests and 15 Playwright E2E tests passing.**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20·%20Neon-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+&nbsp;**[→ Live demo](https://medora-nu7l.vercel.app)** · **[→ Repository](https://github.com/elaheabdali/medora)**
 
 ## More Selected Work
 
