@@ -105,7 +105,7 @@ Bilingual (FA/EN) Next.js storefront for coffee & matcha with cart, checkout, an
 
 Bilingual (FA/EN) multi-tenant telehealth & appointment SaaS — Jalali booking engine with no-overlap slots, clinic subscriptions, and simulated visit rooms. Next.js 16, TypeScript, Prisma, Neon Postgres.
 
-**215 unit tests and 15 Playwright E2E tests passing.**
+**363 unit tests and 42 Playwright E2E tests passing.**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
