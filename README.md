@@ -7,10 +7,10 @@
 Building fast, accessible, bilingual (FA/EN · RTL/LTR) web apps from Tehran, Iran
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Elahe%20Abdali-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elaheabdali/)
-[![Live — Sabzineh](https://img.shields.io/badge/Live-Sabzineh-1E4023?style=flat&logo=vercel&logoColor=white)](https://sabzineh-web.vercel.app)
-[![Live — Qestino](https://img.shields.io/badge/Live-Qestino-0B1F3A?style=flat&logo=vercel&logoColor=white)](https://qestino.vercel.app)
-[![Live — Ela](https://img.shields.io/badge/Live-Ela%20Coffee-4A2E1B?style=flat&logo=vercel&logoColor=white)](https://ela-coffee-yi88.vercel.app)
-[![Live — Medora](https://img.shields.io/badge/Live-Medora-0F766E?style=flat&logo=vercel&logoColor=white)](https://medora-nu7l.vercel.app)
+[![Live — Sabzineh](https://img.shields.io/badge/Live-Sabzineh-1E4023?style=flat&logo=vercel&logoColor=white)](https://sabzineh-web.netlify.app)
+[![Live — Qestino](https://img.shields.io/badge/Live-Qestino-0B1F3A?style=flat&logo=vercel&logoColor=white)](https://qestino.netlify.app)
+[![Live — Ela](https://img.shields.io/badge/Live-Ela%20Coffee-4A2E1B?style=flat&logo=vercel&logoColor=white)](https://ela-coffee.netlify.app)
+[![Live — Medora](https://img.shields.io/badge/Live-Medora-0F766E?style=flat&logo=vercel&logoColor=white)](https://medora-enlz.netlify.app)
 ![Open to work](https://img.shields.io/badge/Open%20to-Front--End%20Roles-E8A020?style=flat)
 
 </div>
@@ -71,7 +71,7 @@ Multi-vendor marketplace for organic & local food with weekly subscription boxes
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20·%20Neon-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-&nbsp;**[→ Live demo](https://sabzineh-web.vercel.app)** · **[→ Repository](https://github.com/elaheabdali/sabzineh)**
+&nbsp;**[→ Live demo](https://sabzineh-web.netlify.app)** · **[→ Repository](https://github.com/elaheabdali/sabzineh)**
 
 ### 💳 Qestino — BNPL Installment Credit Platform
 
@@ -86,7 +86,7 @@ Buy-now-pay-later platform with three panels (customer, merchant, admin): OTP lo
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20·%20Neon-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-&nbsp;**[→ Live demo](https://qestino.vercel.app)** · **[→ Repository](https://github.com/elaheabdali/qestino)**
+&nbsp;**[→ Live demo](https://qestino.netlify.app)** · **[→ Repository](https://github.com/elaheabdali/qestino)**
 
 ### ☕ Ela — Coffee & Matcha Storefront
 
@@ -97,7 +97,7 @@ Bilingual (FA/EN) Next.js storefront for coffee & matcha with cart, checkout, an
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-&nbsp;**[→ Live demo](https://ela-coffee-yi88.vercel.app)** · **[→ Repository](https://github.com/elaheabdali/ela-coffee)**
+&nbsp;**[→ Live demo](https://ela-coffee.netlify.app)** · **[→ Repository](https://github.com/elaheabdali/ela-coffee)**
 
 ### 🩺 Medora — Telehealth & Appointment SaaS
 
@@ -112,7 +112,7 @@ Bilingual (FA/EN) multi-tenant telehealth & appointment SaaS — Jalali booking 
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20·%20Neon-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-&nbsp;**[→ Live demo](https://medora-nu7l.vercel.app)** · **[→ Repository](https://github.com/elaheabdali/medora)**
+&nbsp;**[→ Live demo](https://medora-enlz.netlify.app)** · **[→ Repository](https://github.com/elaheabdali/medora)**
 
 ## More Selected Work
 
